@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Donga Bites – Rokn</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --dark:#0f1f17;
+  --green:#2ecc71;
+  --gold:#f5b041;
+  --light:#f4f6f4;
+  --card:#ffffff;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family: "Cairo", Tahoma, Arial;
+  background:linear-gradient(180deg,#0f1f17,#132a20);
+  color:#fff;
+  scroll-behavior:smooth;
+}
+
+/* ===== HEADER ===== */
+header{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at top,rgba(46,204,113,.25),transparent 40%),
+    linear-gradient(160deg,#0f1f17,#132a20);
+  padding:40px 20px;
+}
+
+header h1{
+  font-size:clamp(36px,6vw,64px);
+  letter-spacing:2px;
+  margin:0;
+}
+
+header p{
+  font-size:20px;
+  margin:20px 0 30px;
+  color:#ddd;
+}
+
+header .cta{
+  background:linear-gradient(135deg,var(--gold),#ffcc70);
+  color:#000;
+  padding:16px 34px;
+  border-radius:40px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 10px 40px rgba(245,176,65,.4);
+  transition:.3s;
+}
+header .cta:hover{
+  transform:translateY(-4px) scale(1.03);
+}
+
+/* ===== SECTIONS ===== */
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+section h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:60px;
+  position:relative;
+}
+section h2::after{
+  content:"";
+  width:80px;
+  height:4px;
+  background:linear-gradient(90deg,var(--green),var(--gold));
+  display:block;
+  margin:20px auto 0;
+  border-radius:10px;
+}
+
+/* ===== MEALS ===== */
+.meal{
+  display:grid;
+  grid-template-columns:220px 1fr;
+  gap:25px;
+  background:linear-gradient(160deg,#ffffff,#f6f6f6);
+  color:#222;
+  border-radius:22px;
+  padding:20px;
+  margin-bottom:35px;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);
+  transition:.4s;
+}
+.meal:hover{
+  transform:translateY(-8px);
+  box-shadow:0 30px 80px rgba(0,0,0,.35);
+}
+
+.meal img{
+  width:100%;
+  border-radius:18px;
+  object-fit:cover;
+}
+
+.meal h3{
+  margin:0;
+  font-size:26px;
+  color:#0f5132;
+}
+
+.price{
+  margin:12px 0;
+  font-size:20px;
+  font-weight:bold;
+  color:#2ecc71;
+}
+
+.meal ul{
+  padding-right:18px;
+  margin:0;
+  line-height:1.8;
+}
+
+/* ===== SIMPLE LIST ===== */
+.simple{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:18px;
+  padding:20px 25px;
+  margin-bottom:15px;
+  font-size:20px;
+  backdrop-filter:blur(8px);
+}
+
+/* ===== CONTACT ===== */
+.contact{
+  text-align:center;
+}
+.whatsapp{
+  display:inline-block;
+  margin-top:30px;
+  background:#25d366;
+  color:#fff;
+  padding:18px 36px;
+  border-radius:40px;
+  font-size:20px;
+  text-decoration:none;
+  box-shadow:0 15px 40px rgba(37,211,102,.45);
+  transition:.3s;
+}
+.whatsapp:hover{
+  transform:translateY(-4px) scale(1.04);
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:800px){
+  .meal{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Donga Bites – Rokn</h1>
+  <p>أكل بيتي بطعم مختلف</p>
+  <a class="cta" href="#menu">شوف المنيو</a>
+</header>
+
+<section id="menu">
+  <h2>منيو التعاقدات – 95 جنيه</h2>
+
+  <div class="meal">
+    <img src="https://i.postimg.cc/sxvpv7Ks/file-0000000029047246a08076edea87110d.png">
+    <div>
+      <h3>وجبة فراخ فرن</h3>
+      <div class="price">95 جنيه</div>
+      <ul>
+        <li>ورك فرخة</li><li>أرز أبيض</li><li>خضار اليوم</li><li>سلطة بلدي</li><li>سلطة طحينة</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="meal">
+    <img src="https://i.postimg.cc/ncmRH9zR/file-000000009a3871f484b9621354aa1819.png">
+    <div>
+      <h3>وجبة كفتة فرن</h3>
+      <div class="price">95 جنيه</div>
+      <ul>
+        <li>4 صوابع كفتة</li><li>أرز أبيض</li><li>خضار اليوم</li><li>سلطة بلدي</li><li>سلطة طحينة</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="meal">
+    <img src="https://i.postimg.cc/MGLVMt31/file-00000000b3b87246b4cad3df0597f783.png">
+    <div>
+      <h3>وجبة بانيه مقلي</h3>
+      <div class="price">95 جنيه</div>
+      <ul>
+        <li>2 قطعة بانيه</li><li>مكرونة بينا</li><li>مخلل</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="meal">
+    <img src="https://i.postimg.cc/zGbJDjWN/file-00000000860871f4a99ef87dd3b54cc7.png">
+    <div>
+      <h3>وجبة شاورما فراخ</h3>
+      <div class="price">95 جنيه</div>
+      <ul>
+        <li>ربع شاورما</li><li>أرز أبيض</li><li>مخلل</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="meal">
+    <img src="https://i.postimg.cc/4xzS1HR4/file-00000000e9207246af8b6abe291dec85.png">
+    <div>
+      <h3>وجبة بانيه جريل</h3>
+      <div class="price">95 جنيه</div>
+      <ul>
+        <li>2 قطعة بانيه</li><li>مكرونة اسباجيتي</li><li>مخلل</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<section>
+  <h2>إضافات البيكري</h2>
+  <div class="simple">باتون ساليه</div>
+  <div class="simple">ميني كرواسون</div>
+  <div class="simple">ميني بيتزا لحوم</div>
+  <div class="simple">رول قرفة</div>
+</section>
+
+<section>
+  <h2>الحلويات</h2>
+  <div class="simple">تشيز كيك – 500 جرام – 155 جنيه</div>
+</section>
+
+<section class="contact">
+  <h2>تواصل معنا</h2>
+  <p>للطلب والتعاقدات</p>
+  <a class="whatsapp" href="https://wa.me/201000000000">واتساب</a>
+</section>
+
+</body>
+  </html>
